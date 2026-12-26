@@ -5,7 +5,7 @@
 <title>Before Zero</title>
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
-<meta property="og:type" content="website"><meta property="og:title" content="Before Zero"><meta property="og:description" content="Before Zero is an online space adventure for PC, set before the Big Bang. Fly your own ship, walk on 241 planets, alone or with four friends."><meta property="og:url" content="https://beforezero.travel404.com/"><meta property="og:image" content="https://beforezero.travel404.com/img/card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="Before Zero"><meta property="og:description" content="Before Zero is an online space adventure for PC, set before the Big Bang. Fly your own ship, walk on 241 planets, alone or with four friends."><meta property="og:url" content="https://beforezero.travel404.com/"><meta property="og:image" content="https://beforezero.travel404.com/img/card-2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Before Zero is an online space adventure for PC, set before the Big Bang. Fly your own ship, walk on 241 planets, alone or with four friends.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,7 @@ h3{font-size:clamp(21px,1.9vw,26px);line-height:1.15;font-weight:700;font-stretc
 .mark .seed{fill:currentColor;stroke:none}
 /* the opening */
 .hero{position:relative;min-height:100vh;min-height:100svh;background:var(--void);color:#fff;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
-.hero video,.hero .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero video,.hero .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:22% 50%;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#060307b3,transparent 20%,transparent 46%,#060307cc 82%,#060307f2),linear-gradient(90deg,#060307d9,#06030780 38%,transparent 72%)}
 nav{display:flex;align-items:center;gap:28px;padding:20px var(--gut)}
 nav .home{margin-right:auto;min-height:44px;display:flex;align-items:center;text-decoration:none}nav .mark{--h:17px;flex-wrap:nowrap}nav .mark svg{stroke-width:11}
@@ -117,7 +117,7 @@ footer p{font-size:14.5px;line-height:1.5;color:#d9c6cc;max-width:62em;margin-to
 @media(max-width:760px){
 nav a:not(.home):not(.keep){display:none}
 .hero h1 .mark{--h:15.6vw;gap:.26em}.hero .end{position:relative}#when{font-size:clamp(13px,4.3vw,22px);line-height:24px;white-space:nowrap}#hold{position:absolute;right:var(--gut);top:calc(24px + clamp(14px,2vw,26px) + 27.5vw - 22px)}
-.hero video,.hero .still{height:72%;object-position:50% 50%}
+.hero video,.hero .still{height:72%;object-position:64% 50%}
 .hero::after{background:linear-gradient(#060307b3,transparent 18%,transparent 26%,#060307b8 40%,#060307 70%)}
 .say .btn{flex:1 1 100%}.say div{width:100%}
 .story .wrap,.join .wrap,.ask .wrap{grid-template-columns:1fr}
@@ -132,8 +132,8 @@ nav a:not(.home):not(.keep){display:none}
 </head>
 <body>
 <header class="hero" id="top">
-<img class="still" src="img/zero.jpg" alt="">
-<video id="bang" muted playsinline preload="auto" poster="img/zero.jpg" aria-label="The Big Bang, running backwards until nothing is left"><source src="film/zero.mp4" type="video/mp4"></video>
+<img class="still" src="img/bang.jpg" alt="">
+<video id="bang" muted playsinline preload="auto" poster="img/bang.jpg" aria-label="The Big Bang, running backwards until nothing is left"><source src="film/bang-wide.mp4" type="video/mp4" media="(min-width: 1100px)"><source src="film/bang.mp4" type="video/mp4"></video>
 <nav><a class="home" href="#top" aria-label="Before Zero, top of the page"><span class="mark"><svg viewBox="0 0 554 100" style="--w:554" aria-hidden="true"><g transform="translate(0)"><path d="M4.5 0V100M0 4.5H46a20.5 20.5 0 0 1 0 41H4M46 45.500a25 25 0 0 1 0 50H0"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 0V100M0 4.500H62M4 50H52"/></g><g transform="translate(270)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/></g><g transform="translate(394)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(492)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g></svg><svg viewBox="0 0 382 100" style="--w:382" aria-hidden="true"><g transform="translate(0)"><path d="M0 4.500H67L7 95.500H74"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(282)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/><circle cx="50" cy="50" r="9" class="seed"/></g></svg></span></a><a href="#story">Story</a><a href="#worlds">Worlds</a><a href="#peoples">Peoples</a><a href="#play">The game</a><a class="keep" href="#join">Free playtest</a></nav>
 <div class="end">
 <div class="row"><button id="hold" type="button" aria-label="Stop the moving picture"><svg viewBox="0 0 18 18"><path id="sign" d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button><p id="when">One billion years before the Big Bang</p></div>
@@ -173,13 +173,16 @@ nav a:not(.home):not(.keep){display:none}
 {
   const $ = (i) => document.getElementById(i), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // The opening: the film runs back to nothing, and the line above the name counts the years down with it.
-  const bang = $('bang'), when = $('when'), last = when.textContent, AGE = 13.8e9;
+  const bang = $('bang'), when = $('when'), last = when.textContent;
+  // Seconds of the film and the years that belong to what it shows then: galaxy, web of the first stars, glowing gas (380,000 years), fire, the first moment.
+  const AGES = [[0, 13.8e9], [3.3, 9e9], [4.7, 2e9], [8.1, 2e8], [8.9, 38e4], [11, 1000], [12.6, 1], [12.77, 0]];
+  const age = (s) => { for (let i = 1; i < AGES.length; i++) { const [a, x] = AGES[i - 1], [b, y] = AGES[i]; if (s < b) return y ? Math.round(x * Math.pow(y / x, (s - a) / (b - a))) : x; } return 0; };
   const show = () => {
-    const d = bang.duration || 9.8, t = bang.currentTime / d;
-    if (bang.ended || t > .985) { when.textContent = last; return; }
+    const s = bang.currentTime;
+    if (bang.ended || s > 14.6) { when.textContent = last; return; }
     if (bang.paused) return;
-    const years = Math.round(AGE * Math.pow(1 - Math.min(1, t / .9), 3));
-    when.textContent = years > 0 ? years.toLocaleString('en-US') + ' years after the Big Bang' : 'Zero';
+    const years = age(s);
+    when.textContent = years > 0 ? years.toLocaleString('en-US') + (years === 1 ? ' year' : ' years') + ' after the Big Bang' : 'Zero';
     requestAnimationFrame(show);
   };
   const hold = $('hold'); let rest = 0, stop = still, seen = true;
