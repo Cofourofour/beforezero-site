@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Before Zero</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<meta property="og:type" content="website"><meta property="og:title" content="Before Zero"><meta property="og:description" content="Before Zero is an online space adventure for PC, set before the Big Bang. Fly your own ship, walk on 241 planets, alone or with four friends."><meta property="og:url" content="https://beforezero.travel404.com/"><meta property="og:image" content="https://beforezero.travel404.com/img/card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Before Zero is an online space adventure for PC, set before the Big Bang. Fly your own ship, walk on 241 planets, alone or with four friends.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+:root{color-scheme:light;--void:#060307;--flash:#fff7f3;--ink:#2a0c17;--soft:#6d4551;--ember:#d93a14;--concord:#12295f;--unbound:#4a0d26;--gut:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--flash);color:var(--ink);font:400 17px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h2{font-size:clamp(32px,4.3vw,54px);line-height:1.05;font-weight:700;font-stretch:118%;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:clamp(21px,1.9vw,26px);line-height:1.15;font-weight:700;font-stretch:112%}
+.band{padding:clamp(56px,8vw,120px) var(--gut)}
+.wrap{max-width:1320px;margin-inline:auto}
+.lead{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:38em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:2px solid transparent;border-radius:3px;background:var(--ember);color:#fff;font:700 17px/1.1 Archivo,"Segoe UI",sans-serif;font-stretch:108%;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b52c0b}.btn.line{background:none;border-color:currentColor}.btn.line:hover{background:#fff;color:var(--ink);border-color:#fff}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
+.mark{display:flex;flex-wrap:wrap;gap:.32em .42em;font-size:var(--h,20px)}
+.mark svg{height:1em;flex:none;width:calc(var(--w) * .01em);fill:none;stroke:currentColor;stroke-width:9;overflow:visible}
+.mark .seed{fill:currentColor;stroke:none}
+/* the opening */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--void);color:#fff;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.hero video,.hero .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#060307b3,transparent 20%,transparent 46%,#060307cc 82%,#060307f2),linear-gradient(90deg,#060307d9,#06030780 38%,transparent 72%)}
+nav{display:flex;align-items:center;gap:28px;padding:20px var(--gut)}
+nav .home{margin-right:auto;min-height:44px;display:flex;align-items:center;text-decoration:none}nav .mark{--h:17px;flex-wrap:nowrap}nav .mark svg{stroke-width:11}
+nav a:not(.home){font-weight:600;font-size:16px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav a:not(.home):hover{text-decoration:underline;text-underline-offset:6px}
+.end{margin-top:auto;padding:0 var(--gut) clamp(28px,5vh,64px)}
+#when{font-size:clamp(17px,1.7vw,24px);font-weight:600;font-variant-numeric:tabular-nums;margin-bottom:clamp(14px,2vw,26px)}
+.hero h1 .mark{--h:min(11.4vw,19vh,190px);flex-direction:column;gap:.27em}
+.row{display:flex;align-items:center;gap:16px;margin-bottom:clamp(14px,2vw,26px)}.row #when{margin:0}#hold{width:44px;height:44px;border:0;background:#0603078c;color:#fff;border-radius:3px;cursor:pointer;display:grid;place-items:center}#hold svg{width:18px;height:18px;fill:currentColor}#hold:hover{background:var(--ember)}.say{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:end;justify-content:space-between;margin-top:clamp(22px,3vw,44px)}
+.say p{font-size:clamp(18px,1.7vw,23px);line-height:1.4;max-width:31em}
+.say div{display:flex;flex-wrap:wrap;gap:14px}
+/* story and film */
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,88px)}
+.story p+p{margin-top:1em}
+.film{background:var(--void);position:relative}
+.film video{width:100%;aspect-ratio:1280/536;background:#000}
+.film button{position:absolute;left:var(--gut);bottom:clamp(18px,3vw,44px);height:58px}
+.note{color:var(--soft);font-size:15px}
+/* worlds */
+.worlds{padding-bottom:0}
+.top{display:flex;flex-wrap:wrap;gap:22px 60px;align-items:end;justify-content:space-between;margin-bottom:clamp(26px,3.4vw,48px)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:56px;height:56px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:3px;cursor:pointer;display:grid;place-items:center}
+.arrows button:hover{background:var(--ink);color:#fff}
+.arrows svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.5}
+.reel{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:0 0 min(86vw,1320px);margin:0;scroll-snap-align:start;position:relative;background:var(--ink)}
+.reel img{width:100%;height:clamp(420px,72vh,760px);object-fit:cover}
+.reel figcaption{position:absolute;inset:auto 0 0;padding:120px clamp(20px,3vw,44px) clamp(20px,2.6vw,38px);color:#fff;background:linear-gradient(transparent,#12050bd9)}
+.reel h3{font-size:clamp(28px,3.6vw,46px)}
+.reel p{font-size:clamp(17px,1.4vw,20px);margin-top:6px}
+.reel small{font-size:14px;opacity:.85}
+/* the two sides */
+.sides{display:grid;grid-template-columns:1fr 1fr;color:#fff}
+.sides article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:var(--concord);min-height:660px}
+.sides article+article{background:var(--unbound)}
+.sides img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.sides div{padding:clamp(30px,3.6vw,60px) clamp(20px,2.8vw,46px);display:flex;flex-direction:column;gap:18px}
+.sides dl{margin:auto 0 0;display:grid;gap:14px}.sides dt{font-size:15px;opacity:.8}.sides dd{margin:0;font-weight:600;font-size:18px;line-height:1.35}
+/* peoples */
+.nine{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--ink)}
+.nine>div{background:var(--flash);padding:clamp(20px,2.4vw,40px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.nine h2{font-size:clamp(25px,2.25vw,40px);text-wrap:pretty}.nine>div{padding-inline:clamp(18px,1.9vw,34px)}
+.nine figure{margin:0;position:relative;min-width:0;overflow:hidden}.nine figure::before{content:"";display:block;padding-top:125%}
+.nine img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nine figcaption{position:absolute;inset:auto 0 0;padding:70px 18px 16px;color:#fff;background:linear-gradient(transparent,#0a0308e0);font-size:15.5px;line-height:1.35}
+.nine b{display:block;font-size:21px;font-stretch:112%}
+/* what you do */
+.do{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(34px,4.4vw,64px) clamp(18px,2.4vw,36px);margin-top:clamp(28px,4vw,56px)}
+.do article{grid-column:span 6}.do article.wide{grid-column:span 12;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(18px,3vw,48px);align-items:stretch}
+.do img{width:100%;aspect-ratio:16/9;object-fit:cover}.do .wide>div{display:flex;flex-direction:column}.do .wide div img{flex:1;aspect-ratio:auto;height:0;min-height:200px;margin-bottom:22px}
+.do h3{margin:18px 0 8px}.do .wide h3{margin-top:0;font-size:clamp(24px,2.8vw,38px)}
+/* cities */
+.cities{background:var(--ink);color:#fff}
+.cities .note{color:#e6c9cf}
+.five{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.five figure{margin:0;grid-column:span 2;position:relative}.five figure:nth-child(-n+2){grid-column:span 3}
+.five img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.five figure:nth-child(-n+2) img{aspect-ratio:1/1}
+.five figcaption{position:absolute;inset:auto 0 0;padding:60px 20px 14px;font-weight:700;font-size:19px;background:linear-gradient(transparent,#12050bd0)}
+/* join */
+.join{background:var(--ember);color:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,6vw,100px);align-items:end}
+.join h2{font-size:clamp(38px,6vw,82px)}
+.join label{font-weight:700;display:block;margin-bottom:10px}
+.join form div{display:flex;gap:10px;flex-wrap:wrap}
+.join input{flex:1 1 240px;min-height:56px;padding:0 18px;border:0;border-radius:3px;background:#fff;color:var(--ink);font:500 18px Archivo,"Segoe UI",sans-serif}
+.join input::placeholder{color:#7d5b66}
+.join .btn{background:var(--ink);min-height:56px}.join .btn:hover{background:#000}
+.join form p{margin-top:14px;font-size:16px;line-height:1.45;font-weight:500}
+/* questions, foot */
+.ask .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,80px)}
+details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:68px;font-weight:700;font-size:20px;font-stretch:108%}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:16px;height:16px;flex:none;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 100% no-repeat}
+details[open] summary::after{background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat}
+details p{padding:0 40px 24px 0;max-width:40em}
+footer{background:var(--void);color:#fff;padding:clamp(44px,6vw,84px) var(--gut) 36px}
+footer .mark{--h:clamp(26px,4.4vw,64px)}
+footer p{font-size:14.5px;line-height:1.5;color:#d9c6cc;max-width:62em;margin-top:26px}
+@media(max-width:1080px){.sides{grid-template-columns:1fr}.sides article{min-height:520px}.nine{grid-template-columns:repeat(2,minmax(0,1fr))}.nine h2{font-size:34px}}
+@media(max-width:760px){
+nav a:not(.home):not(.keep){display:none}
+.hero h1 .mark{--h:15.6vw;gap:.26em}.hero .end{position:relative}#when{font-size:clamp(13px,4.3vw,22px);line-height:24px;white-space:nowrap}#hold{position:absolute;right:var(--gut);top:calc(24px + clamp(14px,2vw,26px) + 27.5vw - 22px)}
+.hero video,.hero .still{height:72%;object-position:50% 50%}
+.hero::after{background:linear-gradient(#060307b3,transparent 18%,transparent 26%,#060307b8 40%,#060307 70%)}
+.say .btn{flex:1 1 100%}.say div{width:100%}
+.story .wrap,.join .wrap,.ask .wrap{grid-template-columns:1fr}
+.do article,.do article.wide{grid-column:span 12;display:block}.do .wide>div{margin-top:12px}.do .wide div img{height:auto;aspect-ratio:16/9;flex:none}
+.five figure,.five figure:nth-child(-n+2){grid-column:span 6}.five img{aspect-ratio:1/1}
+.sides article{grid-template-columns:1fr;min-height:0}.sides img{aspect-ratio:1/1;object-position:50% 14%}.sides dl{margin-top:8px}
+.nine>div{padding:18px}.nine h2{font-size:23px}.nine .lead{font-size:16px}.nine figcaption{padding:50px 12px 12px;font-size:14px}.nine b{font-size:18px}
+.reel img{height:62vh}.film button{height:50px;padding:0 20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<img class="still" src="img/zero.jpg" alt="">
+<video id="bang" muted playsinline preload="auto" poster="img/zero.jpg" aria-label="The Big Bang, running backwards until nothing is left"><source src="film/zero.mp4" type="video/mp4"></video>
+<nav><a class="home" href="#top" aria-label="Before Zero, top of the page"><span class="mark"><svg viewBox="0 0 554 100" style="--w:554" aria-hidden="true"><g transform="translate(0)"><path d="M4.5 0V100M0 4.5H46a20.5 20.5 0 0 1 0 41H4M46 45.500a25 25 0 0 1 0 50H0"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 0V100M0 4.500H62M4 50H52"/></g><g transform="translate(270)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/></g><g transform="translate(394)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(492)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g></svg><svg viewBox="0 0 382 100" style="--w:382" aria-hidden="true"><g transform="translate(0)"><path d="M0 4.500H67L7 95.500H74"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(282)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/><circle cx="50" cy="50" r="9" class="seed"/></g></svg></span></a><a href="#story">Story</a><a href="#worlds">Worlds</a><a href="#peoples">Peoples</a><a href="#play">The game</a><a class="keep" href="#join">Free playtest</a></nav>
+<div class="end">
+<div class="row"><button id="hold" type="button" aria-label="Stop the moving picture"><svg viewBox="0 0 18 18"><path id="sign" d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button><p id="when">One billion years before the Big Bang</p></div>
+<h1 aria-label="Before Zero"><span class="mark"><svg viewBox="0 0 554 100" style="--w:554" aria-hidden="true"><g transform="translate(0)"><path d="M4.5 0V100M0 4.5H46a20.5 20.5 0 0 1 0 41H4M46 45.500a25 25 0 0 1 0 50H0"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 0V100M0 4.500H62M4 50H52"/></g><g transform="translate(270)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/></g><g transform="translate(394)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(492)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g></svg><svg viewBox="0 0 382 100" style="--w:382" aria-hidden="true"><g transform="translate(0)"><path d="M0 4.500H67L7 95.500H74"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(282)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/><circle cx="50" cy="50" r="9" class="seed"/></g></svg></span></h1>
+<div class="say"><p>An online space adventure in the universe that was here before ours. Fly your own ship, alone or with four friends.</p><div><a class="btn" href="#join">Get the free playtest</a><a class="btn line" href="#film">Watch the film</a></div></div>
+</div>
+</header>
+<main>
+<section class="band story" id="story"><div class="wrap">
+<h2>Everybody knows how the universe began. This is what was there before.</h2>
+<div class="lead"><p>There was another galaxy, with its own stars, its own peoples and its own old war. The Concord and the Unbound fought over it for longer than anybody could remember.</p><p>Then something woke up that belonged to neither side. You are one of the people who are left, with an empty pocket and a borrowed ship. And time is running towards zero.</p></div>
+</div></section>
+<section class="film" id="film"><video id="look" preload="none" playsinline poster="img/film.jpg" aria-label="First film of Before Zero, 69 seconds, with sound"><source src="film/first-look.mp4" type="video/mp4"></video><button class="btn" id="go" type="button">Play the first film</button></section>
+<section class="band worlds" id="worlds"><div class="wrap top"><div><h2>241 planets around 48 stars</h2><p class="lead" style="margin-top:16px">You fly there yourself, land, open the door and walk out. These six we shaped by hand.</p></div><div class="arrows"><button type="button" id="back" aria-label="Previous world"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" id="next" aria-label="Next world"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Six worlds" style="margin-inline:calc(var(--gut) * -1)"><figure><img src="img/velmora.jpg" alt="Velmora: A forest where people live inside the trees." loading="lazy" width="1920" height="1080"><figcaption><h3>Velmora</h3><p>A forest where people live inside the trees.</p><small>In the game</small></figcaption></figure><figure><img src="img/hesk.jpg" alt="Hesk: Ice and northern lights. The sun never comes up here." loading="lazy" width="1920" height="1080"><figcaption><h3>Hesk</h3><p>Ice and northern lights. The sun never comes up here.</p><small>In the game</small></figcaption></figure><figure><img src="img/tuthurd.jpg" alt="Tuthurd: A storm that does not end. The towers catch the lightning." loading="lazy" width="1920" height="1080"><figcaption><h3>Tuthurd</h3><p>A storm that does not end. The towers catch the lightning.</p><small>In the game</small></figcaption></figure><figure><img src="img/quarrel.jpg" alt="Quarrel: One tree, and the four seasons that fight around it." loading="lazy" width="1920" height="1080"><figcaption><h3>Quarrel</h3><p>One tree, and the four seasons that fight around it.</p><small>In the game</small></figcaption></figure><figure><img src="img/spire.jpg" alt="Sundrift: A tower of black glass stands in the sand. Nobody built it." loading="lazy" width="1920" height="1080"><figcaption><h3>Sundrift</h3><p>A tower of black glass stands in the sand. Nobody built it.</p><small>In the game</small></figcaption></figure><figure><img src="img/embermaw.jpg" alt="Embermaw: A works on the edge of a volcano. It runs on lava." loading="lazy" width="1920" height="1080"><figcaption><h3>Embermaw</h3><p>A works on the edge of a volcano. It runs on lava.</p><small>Render of the planet</small></figcaption></figure></div></section>
+<section class="sides" aria-label="The two sides">
+<article><img src="img/orsolya.jpg" alt="Orsolya Marrack in white and gold armour, a lantern on her staff" loading="lazy"><div><h2>The Concord</h2><p class="lead">They believe the dark is only a place where nobody has lit a lamp yet.</p><dl><div style="padding:0;gap:0"><dt>Ruler</dt><dd>Orsolya Marrack, the First Lantern</dd></div><div style="padding:0;gap:0"><dt>Capital</dt><dd>Lanterngate</dd></div><div style="padding:0;gap:0"><dt>Peoples</dt><dd>Human, Suloi, Orrun, Tavvi</dd></div></dl></div></article>
+<article><img src="img/tovrak.jpg" alt="Tovrak Ashhand in black armour with violet crystals and horns" loading="lazy"><div><h2>The Unbound</h2><p class="lead">They believe a light only shows your enemy where you are. So they put them out.</p><dl><div style="padding:0;gap:0"><dt>Ruler</dt><dd>Tovrak Ashhand, Holder of the Needle</dd></div><div style="padding:0;gap:0"><dt>Capital</dt><dd>Stormglass</dd></div><div style="padding:0;gap:0"><dt>Peoples</dt><dd>Brenn, Izzar, Qessari, Ilun</dd></div></dl></div></article>
+</section>
+<section class="nine" id="peoples"><div><h2>Nine peoples. You are one of them.</h2><p>A man or a woman of each, with your own colours, markings, hair or feathers.</p></div><figure><img src="img/p-human.jpg" alt="Portrait: Human" loading="lazy" width="760" height="950"><figcaption><b>Human</b>They live in the ship that brought them.</figcaption></figure><figure><img src="img/p-suloi.jpg" alt="Portrait: Suloi" loading="lazy" width="760" height="950"><figcaption><b>Suloi</b>Feathers, sharp eyes and a sharper memory.</figcaption></figure><figure><img src="img/p-orrun.jpg" alt="Portrait: Orrun" loading="lazy" width="760" height="950"><figcaption><b>Orrun</b>The largest of the nine, and the calmest.</figcaption></figure><figure><img src="img/p-tavvi.jpg" alt="Portrait: Tavvi" loading="lazy" width="760" height="950"><figcaption><b>Tavvi</b>About one metre tall. Do not mention it.</figcaption></figure><figure><img src="img/p-brenn.jpg" alt="Portrait: Brenn" loading="lazy" width="760" height="950"><figcaption><b>Brenn</b>Smiths. Their city hangs under an arch of rock.</figcaption></figure><figure><img src="img/p-izzar.jpg" alt="Portrait: Izzar" loading="lazy" width="760" height="950"><figcaption><b>Izzar</b>Half body, half machine. They trade in a storm.</figcaption></figure><figure><img src="img/p-qessari.jpg" alt="Portrait: Qessari" loading="lazy" width="760" height="950"><figcaption><b>Qessari</b>From the bottom of the sea.</figcaption></figure><figure><img src="img/p-ilun.jpg" alt="Portrait: Ilun" loading="lazy" width="760" height="950"><figcaption><b>Ilun</b>Old, quiet, and always watching.</figcaption></figure><figure><img src="img/p-numae.jpg" alt="Portrait: Numae" loading="lazy" width="760" height="950"><figcaption><b>Numae</b>They took no side, so both let them in.</figcaption></figure></section>
+<section class="band" id="play"><div class="wrap"><h2>You start with nothing in a salvage yard</h2>
+<div class="do">
+<article class="wide"><img src="img/bastion.jpg" alt="The Bastion, a grey and orange gunship on a landing pad in the desert" loading="lazy"><div><img src="img/bay.jpg" alt="The crew bay inside the ship: bunks, lockers and warm lamps" loading="lazy"><h3>Walk into your own ship</h3><p>Go up the ramp, pass the bunks, sit down and take off. You fly it to space and to the next planet yourself.</p></div></article>
+<article><img src="img/heliograph.jpg" alt="A pilot in front of a giant glass lens inside the Heliograph" loading="lazy"><h3>Go down there together</h3><p>Dungeons for one to five players. Each one has three bosses, a puzzle and a room that most people walk past.</p></article>
+<article><img src="img/hullforge.jpg" alt="A pilot in a red cape faces two giant smiths in a forge" loading="lazy"><h3>Learn how each foe thinks</h3><p>More than 100 kinds, each with its own way to hurt you and its own way to lose. Six callings and 76 skills to do it with.</p></article>
+<article><img src="img/work.jpg" alt="A pilot looks up at a giant wheel that cuts into blue ice" loading="lazy"><h3>Pick your own work</h3><p>Haul, dig, hunt, scan, or follow the story from chapter to chapter. Every job pays, so every evening gets you somewhere.</p></article>
+<article><img src="img/road.jpg" alt="A pilot stands on a frozen lake under a tree with orange and pink leaves" loading="lazy"><h3>Leave the road</h3><p>Wrecks, ruins, caves and camps wait on planets that have no quest at all. Somebody left things there.</p></article>
+</div></div></section>
+<section class="band cities" id="cities"><div class="wrap"><div class="top"><h2 style="max-width:14em">Now building: a city for every people</h2><p class="note" style="max-width:24em">Renders from our workshop. These cities are not in the game yet. A city goes in when it runs smoothly.</p></div>
+<div class="five"><figure><img src="img/city-qessari.jpg" alt="Qessari, a dry city under the sea" loading="lazy" width="1600" height="900"><figcaption>Qessari, a dry city under the sea</figcaption></figure><figure><img src="img/city-human.jpg" alt="Human, the ship that became a city" loading="lazy" width="1600" height="900"><figcaption>Human, the ship that became a city</figcaption></figure><figure><img src="img/city-brenn.jpg" alt="Brenn, the forge under the arch" loading="lazy" width="1600" height="900"><figcaption>Brenn, the forge under the arch</figcaption></figure><figure><img src="img/city-izzar.jpg" alt="Izzar, the market in the storm" loading="lazy" width="1600" height="900"><figcaption>Izzar, the market in the storm</figcaption></figure><figure><img src="img/city-numae.jpg" alt="Numae, houses in the roots" loading="lazy" width="1600" height="900"><figcaption>Numae, houses in the roots</figcaption></figure></div></div></section>
+<section class="band join" id="join"><div class="wrap"><h2>The first playtest is free</h2>
+<form id="list" novalidate><label for="mail">Your e-mail address</label><div><input id="mail" type="email" autocomplete="email" placeholder="name@example.com" required><button class="btn" type="submit">Tell me the date</button></div><p id="said" role="status">The list opens soon. Until then your address is not sent or kept.</p></form></div></section>
+<section class="band ask" id="questions"><div class="wrap"><h2>Questions</h2><div><details open><summary>When can I play?</summary><p>We are getting the first free playtest ready now. Everybody on the list gets the date first.</p></details><details><summary>What does it cost?</summary><p>The playtest is free. There is nothing to buy in it.</p></details><details><summary>Can I play alone?</summary><p>Yes. The whole story works for one pilot. With friends you can be up to five in one group.</p></details><details><summary>What do I need?</summary><p>A Windows PC with a graphics card for games. We publish the exact list before the playtest opens.</p></details><details><summary>Who makes it?</summary><p>Art Insider, a very small studio. We build in Blender and Unreal Engine 5, and we use AI tools in the workshop.</p></details></div></div></section>
+</main>
+<footer><div class="wrap"><span class="mark"><svg viewBox="0 0 554 100" style="--w:554" aria-hidden="true"><g transform="translate(0)"><path d="M4.5 0V100M0 4.5H46a20.5 20.5 0 0 1 0 41H4M46 45.500a25 25 0 0 1 0 50H0"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 0V100M0 4.500H62M4 50H52"/></g><g transform="translate(270)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/></g><g transform="translate(394)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(492)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g></svg><svg viewBox="0 0 382 100" style="--w:382" aria-hidden="true"><g transform="translate(0)"><path d="M0 4.500H67L7 95.500H74"/></g><g transform="translate(98)"><path d="M0 4.500H62M0 50H56M0 95.500H62"/></g><g transform="translate(184)"><path d="M4.500 100V0M0 4.500H46a23.500 23.500 0 0 1 0 47H4M42 51.500L71 100"/></g><g transform="translate(282)"><path d="M50 4.500a45.500 45.500 0 1 0 .01 0Z"/><circle cx="50" cy="50" r="9" class="seed"/></g></svg></span><p>Before Zero is in development. Pictures and films show the game and the workshop as they are today, and things will change.</p><p>© 2026 Art Insider. Before Zero uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.</p></div></footer>
+<script>
+{
+  const $ = (i) => document.getElementById(i), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // The opening: the film runs back to nothing, and the line above the name counts the years down with it.
+  const bang = $('bang'), when = $('when'), last = when.textContent, AGE = 13.8e9;
+  const show = () => {
+    const d = bang.duration || 9.8, t = bang.currentTime / d;
+    if (bang.ended || t > .985) { when.textContent = last; return; }
+    if (bang.paused) return;
+    const years = Math.round(AGE * Math.pow(1 - Math.min(1, t / .9), 3));
+    when.textContent = years > 0 ? years.toLocaleString('en-US') + ' years after the Big Bang' : 'Zero';
+    requestAnimationFrame(show);
+  };
+  const hold = $('hold'); let rest = 0, stop = still, seen = true;
+  const run = () => { if (!stop && seen) bang.play().catch(() => {}); else bang.pause(); };
+  const sign = () => { $('sign').setAttribute('d', stop ? 'M3 1l13 8-13 8z' : 'M3 2h4v14H3zM11 2h4v14h-4z'); hold.setAttribute('aria-label', stop ? 'Play the moving picture' : 'Stop the moving picture'); };
+  bang.addEventListener('playing', () => requestAnimationFrame(show));
+  bang.addEventListener('ended', () => { when.textContent = last; clearTimeout(rest); rest = setTimeout(() => { if (!stop) { bang.currentTime = 0; run(); } }, 6000); });
+  hold.addEventListener('click', () => { stop = !stop; if (!stop && bang.ended) bang.currentTime = 0; sign(); run(); });
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (!bang.ended) run(); }).observe(bang);
+  sign(); run();
+  // The first film
+  const look = $('look'), go = $('go');
+  go.addEventListener('click', () => { look.controls = true; go.hidden = true; go.style.display = 'none'; look.play().catch(() => {}); look.focus(); });
+  // The worlds
+  const reel = $('reel'), step = (n) => { const w = reel.firstElementChild.getBoundingClientRect().width + 6, at = reel.scrollLeft + reel.clientWidth >= reel.scrollWidth - 4; reel.scrollTo({ left: n > 0 && at ? 0 : Math.round(reel.scrollLeft / w + n) * w, behavior: still ? 'auto' : 'smooth' }); };
+  $('next').addEventListener('click', () => step(1)); $('back').addEventListener('click', () => step(-1));
+  reel.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
+  // The list: this is the draft of the site, so nothing is sent and the page says so.
+  $('list').addEventListener('submit', (e) => {
+    e.preventDefault(); const m = $('mail');
+    if (!m.checkValidity()) { $('said').textContent = 'That does not look like an e-mail address yet. Check it and press the button again.'; m.focus(); return; }
+    $('said').textContent = 'The list is not open yet, so your address was not sent or kept. Come back soon.';
+  });
+}
+</script>
+</body>
+</html>
